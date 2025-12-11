@@ -1,3 +1,4 @@
+import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:flutter/material.dart';
 import 'package:note_pad/widgets/header.dart';
 
@@ -9,6 +10,7 @@ class NoteListPage extends StatefulWidget {
 }
 
 class _NoteListPageState extends State<NoteListPage> {
+   final CollectionReference _notesRef = FirebaseFirestore.instance.collection('notes');
   @override
   Widget build(BuildContext context) {
     return Scaffold(
